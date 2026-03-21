@@ -1,11 +1,13 @@
 #!/usr/bin/env bash
 
-export ANTHROPIC_AUTH_TOKEN=$(security find-generic-password -a "$USER" -s "ANTHROPIC_AUTH_TOKEN" -w 2>/dev/null)
+export ANTHROPIC_AUTH_TOKEN=$(security find-generic-password -a "$USER" -s "anthropic_api_token" -w 2>/dev/null)
 export ANTHROPIC_BASE_URL="https://litellm.private.ia-prod.lifen.fr/"
+export APPSIGNAL_PERSONAL_API_TOKEN=$(security find-generic-password -s "appsignal_personal_api_token" -w 2>/dev/null)
 export CDPATH=$HOME/projects/lifen
+export CIRCLECI_TOKEN=$(security find-generic-password -s "circle_ci_claude_code_token" -w 2>/dev/null)
 export CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS=1
 export EDITOR=code
-export GITHUB_NPM_TOKEN=$(security find-generic-password -s "GITHUB_NPM_TOKEN" -w 2>/dev/null)
+export GITHUB_NPM_TOKEN=$(security find-generic-password -s "npm_token" -w 2>/dev/null)
 export GPG_TTY=$(tty)
 export HOMEBREW_NO_ANALYTICS=1
 export LANG="en_US.UTF-8"
@@ -16,3 +18,4 @@ export OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
 export OVERCOMMIT_DISABLE=1
 export PATH="$HOME/bin:./bin:./node_modules/.bin:${PATH}:/usr/local/sbin"
 export ZSH=~/.oh-my-zsh
+
