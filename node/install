@@ -1,5 +1,10 @@
-curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | zsh
+#!/usr/bin/env bash
 
-nvm install --lts
+rm -rf $HOME/.nvm
+brew uninstall --force nvm 2>/dev/null
+echo "Cleaned up existing nvm installation"
+
+mise use --global node@lts
+
 corepack enable
 yarn set version stable
