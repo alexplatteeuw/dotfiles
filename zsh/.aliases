@@ -24,6 +24,12 @@ alias clifenbs="clifen app debug-sh core-apps-backend --env staging"
 alias clifenbp="clifen app debug-sh core-apps-backend --env production"
 alias clifennp="clifen app debug-sh nestor --env production"
 alias clifenns="clifen app debug-sh nestor --env staging"
+alias clifenmp="clifen app debug-sh marvin --env production"
+alias clifenms="clifen app debug-sh marvin --env staging"
 alias clifenop="clifen app debug-sh sending-orchestrator --env production"
 alias clifenos="clifen app debug-sh sending-orchestrator --env staging"
 alias clifen_logout="clifen kube logout"
+
+# claude
+alias plans="code ~/projects/lifen/plans"
+alias ccs="code ~/.claude/CLAUDE.md ~/.claude/settings.json"
