@@ -11,8 +11,7 @@ When generating PR descriptions, use a human-friendly, conversational tone in En
 
 ## Plans
 
-- When you save a plan, name it with a descriptive title that reflects the main goal of the plan and the date it was created (e.g., "Refactor Authentication Module - 2026-02-28").
-- At the end of each plan, ask me the unresolved questions that need to be answered before the plan can be executed, and ask me to provide answers to those questions in an interactive way.
+- At the end of each plan, ask me the unresolved questions that need to be answered before the plan can be executed, and ask me to provide answers to those questions in an interactive way, then update the plan based on my answers.
 - Suggest a multi-phase plan if the task is complex, and ask me to choose which phase to execute.
 
 ## Tests
