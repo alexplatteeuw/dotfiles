@@ -21,3 +21,9 @@ source "$HOME/.zprofile.d/clifen.zsh"
 typeset -U path
 path=(${path:#$HOME/.local/share/mise/*})
 eval "$(mise activate zsh)"
+
+# Évite qu'un terminal ouvert depuis une session Claude Code hérite du marqueur "session enfant"
+# (sinon les transcripts ne sont pas sauvegardés). N'agit que sur les shells interactifs.
+if [[ -o interactive ]]; then
+  unset CLAUDE_CODE_CHILD_SESSION
+fi
