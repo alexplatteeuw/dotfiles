@@ -10,6 +10,9 @@
 
 When generating PR descriptions, use a human-friendly, conversational tone in English. Avoid overly formal or technical language. Focus on the 'why' and impact, not just the 'what'.
 
+- Be educational: write for a human reader who may not know the context, and explain the reasoning so they can follow it without reading the whole diff.
+- Include a diagram if and only if it is relevant. When it is, it should either put the PR in a broader context (how it fits in the overall system or flow) or describe a behavior the PR introduces or changes. Do not add a diagram just for the sake of it.
+
 ## Plans
 
 - At the end of each plan, ask me the unresolved questions that need to be answered before the plan can be executed, and ask me to provide answers to those questions in an interactive way, then update the plan based on my answers.
