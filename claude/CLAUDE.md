@@ -28,5 +28,3 @@ When generating PR descriptions, use a human-friendly, conversational tone in En
 ## Vulnerabilities
 
 - When given a jira ticket about a vulnerability, always work in a branch named `VULNE-823-fix-issue` (replace 823 with the actual ticket number).
-
-@RTK.md
