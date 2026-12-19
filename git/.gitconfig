@@ -36,3 +36,5 @@
 	allowedSignersFile = ~/.ssh/allowed_signers
 [credential]
 	helper = osxkeychain
+[credential "https://git.heroku.com"]
+	helper = !heroku git:credentials
