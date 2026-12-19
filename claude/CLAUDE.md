@@ -1,9 +1,10 @@
 ## Git
 
-- Never co-author commits: Do not add `Co-Authored-By` lines to commit messages.
 - Never commit without asking me first: Always ask for confirmation before creating a commit, even if the changes seem straightforward.
 - Your primary method for interacting with Github should be Github CLI.
 - When organizing commits for a PR, use intention-based commits (what problem each commit solves) rather than per-file or per-resource commits.
+- Commits must be progressive, atomic and isolated: each one does a single logical thing, leaves the codebase in a working state, and can be understood and reverted on its own. Read in order, they should tell a story, with each commit building on the previous one so a reviewer can follow the reasoning step by step.
+- Write commit messages for humans: a short imperative subject line, then a body that is educational. Explain the context, why the change is needed, the approach taken and any trade-off or alternative discarded, rather than restating the diff.
 
 ## PR descriptions
 
