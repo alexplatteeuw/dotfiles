@@ -16,4 +16,8 @@ source $ZSH/oh-my-zsh.sh
 unalias rm cp mv # Remove interactive rm/cp/mv by default (brought by plugins/common-aliases)
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source "$HOME/.zprofile.d/clifen.zsh"
+# Retire les entrées mise héritées d'un terminal parent (VS Code, Orca...) : sinon mise ne remonte pas
+# ses outils en tête du PATH et /usr/bin/ruby passe devant.
+typeset -U path
+path=(${path:#$HOME/.local/share/mise/*})
 eval "$(mise activate zsh)"
