@@ -1,5 +1,7 @@
-# Place a copy of this config to ~/.aerospace.toml
-# After that, you can edit ~/.aerospace.toml to your liking
+config-version = 2
+
+# Workspaces that stay alive even when empty (in v1 they were inferred from the key bindings)
+persistent-workspaces = ['1', '2', '3', '4', '5', '6', '7', '8', '9']
 
 # You can use it to add commands that run after AeroSpace startup.
 # Available commands : https://nikitabobko.github.io/AeroSpace/commands
@@ -138,18 +140,22 @@ automatically-unhide-macos-hidden-apps = true
 [workspace-to-monitor-force-assignment]
     1 = 1
     2 = 3
-    3 = 2
+    3 = 'built-in'
     4 = 1
-    5 = 2
+    5 = 'built-in'
     6 = 1
 
 [[on-window-detected]]
-    if.app-id = 'company.thebrowser.Browser'
+    if.app-id = 'app.zen-browser.zen'
     run = ['move-node-to-workspace 1 --focus-follows-window']
 
 [[on-window-detected]]
     if.app-id = 'com.microsoft.VSCode'
-    run = ['move-node-to-workspace 2 --focus-follows-window']
+    run = ['layout tiling', 'move-node-to-workspace 2 --focus-follows-window']
+
+[[on-window-detected]]
+    if.app-id = 'com.stablyai.orca'
+    run = ['layout tiling', 'move-node-to-workspace 2 --focus-follows-window']
 
 [[on-window-detected]]
     if.app-id = 'com.tinyspeck.slackmacgap'
