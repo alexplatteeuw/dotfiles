@@ -17,17 +17,17 @@ alias testf='CI=true bundle exec rspec --only-failures'
 alias ftest='HEADLESS=0 CI=true bundle exec rspec'
 
 # consoles
-alias clifenap="clifen app debug-sh alphonse --env production"
-alias clifenapp="clifen app debug-sh alphonse --env post-prod"
-alias clifenas="clifen app debug-sh alphonse --env staging"
-alias clifenbs="clifen app debug-sh core-apps-backend --env staging"
-alias clifenbp="clifen app debug-sh core-apps-backend --env production"
-alias clifennp="clifen app debug-sh nestor --env production"
-alias clifenns="clifen app debug-sh nestor --env staging"
-alias clifenmp="clifen app debug-sh marvin --env production"
-alias clifenms="clifen app debug-sh marvin --env staging"
-alias clifenop="clifen app debug-sh sending-orchestrator --env production"
-alias clifenos="clifen app debug-sh sending-orchestrator --env staging"
+alias clifenap="clifen app debug-sh alphonse --env gcp-production"
+alias clifenapp="clifen app debug-sh alphonse --env gcp-post-prod"
+alias clifenas="clifen app debug-sh alphonse --env gcp-staging"
+alias clifenbs="clifen app debug-sh core-apps-backend --env gcp-staging"
+alias clifenbp="clifen app debug-sh core-apps-backend --env gcp-production"
+alias clifennp="clifen app debug-sh nestor --env gcp-production"
+alias clifenns="clifen app debug-sh nestor --env gcp-staging"
+alias clifenmp="clifen app debug-sh marvin --env gcp-production"
+alias clifenms="clifen app debug-sh marvin --env gcp-staging"
+alias clifenop="clifen app debug-sh sending-orchestrator --env gcp-production"
+alias clifenos="clifen app debug-sh sending-orchestrator --env gcp-staging"
 alias clifen_logout="clifen kube logout"
 
 # claude
