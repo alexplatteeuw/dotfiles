@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+rm -rf $HOME/jdk $HOME/.sdkman $HOME/.jenv
+brew uninstall --cask --force temurin 2>/dev/null
+brew uninstall --force openjdk jenv 2>/dev/null
+sudo rm -rf /Library/Java/JavaVirtualMachines/* 2>/dev/null
+echo "Cleaned up existing java installation"
+
+mise use --global java@temurin
+
+echo "Current java version:"
+java -version

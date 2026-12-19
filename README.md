@@ -56,12 +56,17 @@ Finally, run the scripts:
    ./ruby/install
    ```
 
-7. **Install Zsh**
+7. **Install Java environment**
+   ```bash
+   ./java/install
+   ```
+
+8. **Install Zsh**
    ```bash
    ./zsh/install
    ```
 
-8. **Configure iTerm2 preferences**
+9. **Configure iTerm2 preferences**
    ```bash
    ./iTerm2/install
    ```
