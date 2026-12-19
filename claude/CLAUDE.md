@@ -20,6 +20,9 @@ When generating PR descriptions, use a human-friendly, conversational tone in En
 
 ## Tests
 
+- Do not run the full test suite (specs) while coding or before each commit, to keep coding sessions fast. Run it once, right before opening a PR, together with the linters.
+- If specs fail at that point, fix them by folding the changes into the existing commits (`git commit --fixup` then `git rebase -i --autosquash`, or `git commit --amend` for the last commit) before opening the PR. Do not add separate "fix specs" commits.
+- Exception: when I ask you to fix or investigate a specific failing test, run that test as needed (see below).
 - If I give you failing tests, use git bisect to find the commit that introduced the failure, and report it to me.
 - If you fix a failing test:
   - always try to reproduce the failure locally before fixing it to understand the root cause.
@@ -27,7 +30,9 @@ When generating PR descriptions, use a human-friendly, conversational tone in En
 
 ## Linter
 
-- Run linters on the codebase before creating commits, and fix any issues they report. If there are any warnings that cannot be fixed automatically, report them to me and ask for guidance on how to proceed.
+- Do not run linters while coding or before each commit, to keep coding sessions fast. Run them once, right before opening a PR.
+- Fix any issues they report. If there are any warnings that cannot be fixed automatically, report them to me and ask for guidance on how to proceed.
+- Fixes must be folded into the existing commits (e.g. `git commit --fixup` then `git rebase -i --autosquash`, or `git commit --amend` for the last commit), not added as extra "fix lint" commits. The PR is opened only once everything is clean.
 
 ## Vulnerabilities
 
