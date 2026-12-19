@@ -13,7 +13,7 @@ fpath=(/Users/alexplatteeuw/.docker/completions $fpath)
 
 source $ZSH/oh-my-zsh.sh
 
-unalias rm # Remove interactive rm by default (brought by plugins/common-aliases)
+unalias rm cp mv # Remove interactive rm/cp/mv by default (brought by plugins/common-aliases)
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source "$HOME/.zprofile.d/clifen.zsh"
 eval "$(mise activate zsh)"
