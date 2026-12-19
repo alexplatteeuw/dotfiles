@@ -31,9 +31,8 @@ testp() {
 
   # Run tests, precompiling assets if necessary
   if [ ! -d './public/assets' ]; then
-    RAILS_ENV=test rails assets:precompile
+    RAILS_ENV=test bundle exec rails assets:precompile
   fi
-  
   CI=true bundle exec flatware rspec "$@" --tag '~slow'
 
   # Restore original RUBYOPT value
