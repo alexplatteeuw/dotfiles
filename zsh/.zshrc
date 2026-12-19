@@ -8,6 +8,9 @@ ZSH_DISABLE_COMPFIX=true
 
 plugins=(git common-aliases)
 
+# Docker CLI completions: fpath must be set before oh-my-zsh, which runs compinit once
+fpath=(/Users/alexplatteeuw/.docker/completions $fpath)
+
 source $ZSH/oh-my-zsh.sh
 
 unalias rm # Remove interactive rm by default (brought by plugins/common-aliases)
