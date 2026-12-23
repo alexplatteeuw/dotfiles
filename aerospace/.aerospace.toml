@@ -146,7 +146,7 @@ automatically-unhide-macos-hidden-apps = true
     6 = 1
 
 [[on-window-detected]]
-    if.app-id = 'app.zen-browser.zen'
+    if.app-id = 'dk.kildahl.cra'
     run = ['move-node-to-workspace 1 --focus-follows-window']
 
 [[on-window-detected]]
